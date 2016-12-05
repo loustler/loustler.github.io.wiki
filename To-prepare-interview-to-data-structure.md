@@ -22,9 +22,9 @@ This contents used to Korean.
 # Tree
 - [Gist](https://gist.github.com/loustler/2102bf1eb5a8a03af7e26326b52ee5e8)
 
-# Graph
-
 # Heap
+
+# Graph
 
 # Summary
 
