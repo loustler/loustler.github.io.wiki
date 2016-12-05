@@ -6,6 +6,7 @@ This contents used to Korean.
 3. [Queue](./#queue)
 4. [Tree](./#tree)
 5. [Graph](./#graph)
+6. [Summary](./#summary)
 
 
 # LinkedList
@@ -17,3 +18,13 @@ This contents used to Korean.
 # Tree
 
 # Graph
+
+# Summary
+
+종류 | 요약 | 사용 예
+----|----|----
+LinkedList| 단방향과 양방향이 있음.<br>가장 기본적인 자료구조.<br>단방향은 tail에 다음에 이어질 next element를 넣음.<br>양방향은 head에 before element를 넣음 | List를 구현할 때 쓰거나 함 
+Stack | LIFO(List In First Out)의 대표적인 예.<br>push와 pop을 이용해서만 자료의 삽입과 삭제가 이루어짐.<br>빨래통을 생각하면 됨(한 쪽으로만 쭉 쌓고 제일 마지막에 넣은 빨래가 제일 먼저 꺼내짐) | 1. 역순문자열 만들기<br>2. 브라우저의 뒤로가기 
+Queue | |
+Tree | |
+Graph | |
