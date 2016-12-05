@@ -9,14 +9,18 @@ This contents used to Korean.
 6. [Graph](./#graph)
 7. [Summary](./#summary)
 
-
 # LinkedList
-[my gist](https://gist.github.com/loustler/4862d401e4e9ac82eba372edacee261d)
+- [Sigle LinkedList in Gist](https://gist.github.com/loustler/4862d401e4e9ac82eba372edacee261d)
+- [Double LinkedList in Gist](https://gist.github.com/loustler/3c096d3484d4ccf9ce014e9ef9b96146)
+
 # Stack
+- [Gist](https://gist.github.com/loustler/a707a07ce80933627f6276d586291d48)
 
 # Queue
+- [Gist](https://gist.github.com/loustler/2b780b6b810edff4144303a5b8c6dd33)
 
 # Tree
+- [Gist](https://gist.github.com/loustler/2102bf1eb5a8a03af7e26326b52ee5e8)
 
 # Graph
 
