@@ -10,7 +10,7 @@ This contents used to Korean.
 
 
 # LinkedList
-
+[my gist](https://gist.github.com/loustler/4862d401e4e9ac82eba372edacee261d)
 # Stack
 
 # Queue
