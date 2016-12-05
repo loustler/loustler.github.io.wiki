@@ -1,13 +1,13 @@
 This contents used to Korean.
 
 # List of contents
-1. [LinkedList](./#linkedlist)
-2. [Stack](./#stack)
-3. [Queue](./#queue)
-4. [Tree](./#tree)
-5. [Heap](./#heap)
-6. [Graph](./#graph)
-7. [Summary](./#summary)
+1. [LinkedList](#linkedlist)
+2. [Stack](#stack)
+3. [Queue](#queue)
+4. [Tree](#tree)
+5. [Heap](#heap)
+6. [Graph](#graph)
+7. [Summary](#summary)
 
 # LinkedList
 - [Sigle LinkedList in Gist](https://gist.github.com/loustler/4862d401e4e9ac82eba372edacee261d)
