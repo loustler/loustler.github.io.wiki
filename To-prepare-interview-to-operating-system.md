@@ -22,3 +22,18 @@ OS에서 아무 때나 Thread의 실행을 멈추고 다른 Thread를 실행시�
 **비선점형 Threading(혹은 협력형 모델)**은 어떤 Thread가 멈추고 다른 Thread가 실행되려면,<br>
 원래 실행되고 있던 Thread에서 명시적으로 어떤 행동을 해야한다.<br>
 다른 Thread가 시작될 수 있도록 한 Thread를 멈추는 것을 **Context Switching**이라고 한다.
+
+# Process
+## Definition
+Process는 ~~CPU를 사용하기 위한 단위~~ Thread가 Processor를 사용하기 위한 최소의 단위<br>
+Process에는 여러개의 Thread가 만들어질 수 있고 최소 1개 이상의 Thread를 가지고 있다.
+
+
+# Summary
+
+Process | Thread
+----|----
+큰 그릇 | 큰 그릇에 담기는 것 
+여러 개의 Thread를 가짐 | 하나의 프로세스에 여러개 만들어짐 
+OS로부터 작업을 받는 작업의 단위 | Process가 할당받은 자원을 이용하는 실행의 단위
+Process 간의 자원을 공유할 수 없음 | Thread간에는 자원을 공유할 수 있음
