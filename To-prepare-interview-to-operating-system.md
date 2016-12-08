@@ -65,3 +65,4 @@ Process에는 여러개의 Thread가 만들어질 수 있고 최소 1개 이상�
 Process | Thread
 ----|----
 OS로부터 작업을 받는 작업의 단위 | Process가 할당받은 자원을 이용하는 실행의 단위
+Context Switching의 오버헤드가 큼 | Context Switching의 오버헤드가 Process에 비해 작음
