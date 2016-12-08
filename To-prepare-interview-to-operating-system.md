@@ -70,8 +70,16 @@ Process에는 여러개의 Thread가 만들어질 수 있고 최소 1개 이상�
  2. 자원의 효율적인 사용
  3. 사용자에 대한 응답성 향상(퍼포먼스 상승)
 
-# Summary
+# What's difference between thread and process?
+Process | Thread
+----|----
+실행되고 있는 프로그램 개체 | process 안에 존재
+시스템 자원이 할당되는 독립적인 개체 | heap memory 공유 (별도의 Register와 Stack을 가짐)
+각 process는 별도의 주소 공간에서 실행 | process의 특정한 수행 경로
+다른 process의 변수나 자료에 접근할 수 없음 | 같은 process의 다른 thread의 변경결과를 즉시 볼 수 있음
+다른 process의 자원에 접근하려면 process간 통신(IPC) 사용 | 
 
+# Summary
 Process | Thread
 ----|----
 독립적으로 존재 | Process에 종속적
