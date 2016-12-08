@@ -29,6 +29,10 @@ OS에서 아무 때나 Thread의 실행을 멈추고 다른 Thread를 실행시�
  2. Dead Lock
     - 두 Thread가 서로 상대방이 쥐고 있는 자물쇠가 풀리기만을 기다리면서 가로막는 상황 
     - 일종의 무한대기 상태
+ 3. Busy Wait
+    - 대기 중인 Thread가 활성 상태이지만 실제로는 아무것도 하지 않고 있는 상태
+    - 자물쇠를 받기 위해 대기 중이지만 대기 중인 Thread를 실행시키고 있음
+    - monitor 와 semaphore를 통해 피할 수 있음
 
 # Process
 ## Definition
@@ -50,6 +54,11 @@ Process에는 여러개의 Thread가 만들어질 수 있고 최소 1개 이상�
    - 가장 기본적인 방식 외에도 다양한 방식의 semaphore가 있음.
      1. Counting Semaphore : 정해진 숫자 N이 있어서 최대 N개의 Thread에서 동시에 자원에 접근할 수 있음.
      2. Event Semaphore : 어떤 이벤트가 발생했음을 대기중인 Thread 중 하나 또는 대기중인 모든 Thread에 알림
+
+# Why use the Thread?
+ 1. CPU 사용률을 향상
+ 2. 자원의 효율적인 사용
+ 3. 사용자에 대한 응답성 향상(퍼포먼스 상승)
 
 # Summary
 
