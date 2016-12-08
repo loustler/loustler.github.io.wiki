@@ -66,3 +66,4 @@ Process | Thread
 ----|----
 OS로부터 작업을 받는 작업의 단위 | Process가 할당받은 자원을 이용하는 실행의 단위
 Context Switching의 오버헤드가 큼 | Context Switching의 오버헤드가 Process에 비해 작음
+독립적인 자원공간 소유 | Stack memory를 제외한 memory를 공유
