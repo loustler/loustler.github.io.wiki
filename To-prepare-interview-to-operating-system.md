@@ -23,11 +23,33 @@ OS에서 아무 때나 Thread의 실행을 멈추고 다른 Thread를 실행시�
 원래 실행되고 있던 Thread에서 명시적으로 어떤 행동을 해야한다.<br>
 다른 Thread가 시작될 수 있도록 한 Thread를 멈추는 것을 **Context Switching**이라고 한다.
 
+## Problem
+ 1. Data race
+    - 여러 Thread가 데이터를 서로 선점하려고 경쟁을 벌이는 현상
+ 2. Dead Lock
+    - 두 Thread가 서로 상대방이 쥐고 있는 자물쇠가 풀리기만을 기다리면서 가로막는 상황 
+    - 일종의 무한대기 상태
+
 # Process
 ## Definition
 Process는 ~~CPU를 사용하기 위한 단위~~ Thread가 Processor를 사용하기 위한 최소의 단위<br>
 Process에는 여러개의 Thread가 만들어질 수 있고 최소 1개 이상의 Thread를 가지고 있다.
 
+# Term
+ 1. monitor
+   - 상호 배제 자물쇠(mutual exclusion lock)로 보호되는 루틴의 집합
+   - 자물쇠의 획득/해제를 처리해 줌.
+   - 비선점형 Thread : 실행 중일 때 자원을 획득하고 자발적으로 끝날 때까지 중지시킬 수 없음.
+   - 일종의 자물쇠를 주고 자물쇠를 획득하기 전까지 monitor에 속하는 루틴을 실행할 수 없다.
+ 2. semaphore
+   - 공유자원을 보호하기 위한 자물쇠만 있음.
+   - Thread 에서 공유 자원을 사용하려면 자물쇠를 획득해야 함.
+   - 자물쇠를 획득/해제를 수동으로 해야 함.
+   - 자물쇠를 쥐고 있던 Thread에서 자물쇠를 놓아주는 순간 대기하고 있던 Thread가 자물쇠를 획득함
+     - 가장 기본적인 방식이며 이것을 상호배제(mutual exclusion) 줄여서 mutex semaphore라고 함
+   - 가장 기본적인 방식 외에도 다양한 방식의 semaphore가 있음.
+     1. Counting Semaphore : 정해진 숫자 N이 있어서 최대 N개의 Thread에서 동시에 자원에 접근할 수 있음.
+     2. Event Semaphore : 어떤 이벤트가 발생했음을 대기중인 Thread 중 하나 또는 대기중인 모든 Thread에 알림
 
 # Summary
 
